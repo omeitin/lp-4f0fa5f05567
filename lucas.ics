@@ -63,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Healthy Food Guidelines (M10\,L3)
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26846@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Mon No
  v 30 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26837@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Tue De
  c 1 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assignm
@@ -84,10 +84,27 @@ TRANSP:TRANSPARENT
 URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26837
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:✏️ Algebra 1 · Quiz: 🧐✏️ IXL Quiz Slope and Linear Equ
+ ations
+DTSTART;TZID=America/New_York:20261203T150000
+DTEND;TZID=America/New_York:20261203T151500
+DTSTAMP:20261130T211505Z
+UID:lucas-assignment-29353@planner
+DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Thu Dec 3 3:00 PM\nhttps:/
+ /stbrendanhigh.instructure.com/courses/1220/assignments/29353
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/29353
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quiz in 1 hour: 🧐✏️ IXL Quiz Slope and Linear Equations
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26840@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Thu De
  c 3 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assignm
@@ -99,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:📝 World History · Test: Topic 11-Test
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-28887@planner
 DESCRIPTION:World History - Aguiar - 1(A)\nDue Thu Dec 3 end of day\nhttps
  ://stbrendanhigh.instructure.com/courses/1231/assignments/28887
@@ -112,10 +129,26 @@ TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:📝 Spanish 2 · Test: TEST- Proyecto "Las Navidades"
+DTSTART;TZID=America/New_York:20261204T130000
+DTEND;TZID=America/New_York:20261204T131500
+DTSTAMP:20261130T211505Z
+UID:lucas-assignment-29120@planner
+DESCRIPTION:Spanish 2 - Alvarez - 7(A)\nDue Fri Dec 4 1:00 PM\nhttps://stb
+ rendanhigh.instructure.com/courses/1180/assignments/29120
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1180/assignments/29120
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Test in 1 hour: TEST- Proyecto "Las Navidades"
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26842@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Mon De
  c 7 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assignm
@@ -124,10 +157,49 @@ TRANSP:TRANSPARENT
 URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26842
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Algebra 1 · Homework: ✅ IXLs in Section L 5-6-8-9
+DTSTART;TZID=America/New_York:20261208T080000
+DTEND;TZID=America/New_York:20261208T081500
+DTSTAMP:20261130T211505Z
+UID:lucas-assignment-29271@planner
+DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 8:00 AM\nhttps:/
+ /stbrendanhigh.instructure.com/courses/1220/assignments/29271
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/29271
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:✏️ Algebra 1 · Quiz: 🧐✏️ Quiz# 3 Lessons 3.1-3.6 and 4
+ .1
+DTSTART;TZID=America/New_York:20261208T150000
+DTEND;TZID=America/New_York:20261208T151500
+DTSTAMP:20261130T211505Z
+UID:lucas-assignment-29257@planner
+DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 3:00 PM\nhttps:/
+ /stbrendanhigh.instructure.com/courses/1220/assignments/29257
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/29257
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quiz in 1 hour: 🧐✏️ Quiz# 3 Lessons 3.1-3.6 and 4.1
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Algebra 1 · Homework: 📘 Pearson HW Lesson 4.1
+DTSTART;TZID=America/New_York:20261208T200000
+DTEND;TZID=America/New_York:20261208T201500
+DTSTAMP:20261130T211505Z
+UID:lucas-assignment-29256@planner
+DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 8:00 PM\nhttps:/
+ /stbrendanhigh.instructure.com/courses/1220/assignments/29256
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/29256
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26845@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Thu De
  c 10 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -139,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Nutrient Labels and Food Safety (M10\,L4)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261129T211326Z
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26849@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
  c 11 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -149,11 +221,11 @@ URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26849
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
-DTSTART;TZID=America/New_York:20261215T150000
-DTEND;TZID=America/New_York:20261215T151500
-DTSTAMP:20261129T211326Z
+DTSTART;TZID=America/New_York:20261216T150000
+DTEND;TZID=America/New_York:20261216T151500
+DTSTAMP:20261130T211505Z
 UID:lucas-assignment-26749@planner
-DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 15 3:00 PM\nhttps:
+DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
 TRANSP:TRANSPARENT
 URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/26749

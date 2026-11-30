@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:13:26.080707-05:00",
+  "updated": "2026-11-30T16:15:05.152846-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1002,6 +1002,22 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26837"
     },
     {
+      "id": "29353",
+      "title": "🧐✏️ IXL Quiz Slope and Linear Equations",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Quiz",
+      "status": "due",
+      "due": "2026-12-03T15:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29353"
+    },
+    {
       "id": "26840",
       "title": "Dress Out / Participation",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1034,6 +1050,22 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/28887"
     },
     {
+      "id": "29120",
+      "title": "TEST- Proyecto \"Las Navidades\"",
+      "course": "Spanish 2 - Alvarez - 7(A)",
+      "subject": "Spanish 2",
+      "subject_key": "spa",
+      "teacher": "Alvarez",
+      "color": "#e11d48",
+      "primary": true,
+      "type": "Test",
+      "status": "due",
+      "due": "2026-12-04T13:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1180/assignments/29120"
+    },
+    {
       "id": "26842",
       "title": "Dress Out / Participation",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1048,6 +1080,54 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26842"
+    },
+    {
+      "id": "29271",
+      "title": "✅ IXLs in Section L 5-6-8-9",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Homework",
+      "status": "due",
+      "due": "2026-12-08T08:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29271"
+    },
+    {
+      "id": "29257",
+      "title": "🧐✏️ Quiz# 3 Lessons 3.1-3.6 and 4.1",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Quiz",
+      "status": "due",
+      "due": "2026-12-08T15:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29257"
+    },
+    {
+      "id": "29256",
+      "title": "📘 Pearson HW Lesson 4.1",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Homework",
+      "status": "due",
+      "due": "2026-12-08T20:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29256"
     },
     {
       "id": "26845",
@@ -1092,7 +1172,7 @@
       "primary": true,
       "type": "Test",
       "status": "due",
-      "due": "2026-12-15T15:00:00-05:00",
+      "due": "2026-12-16T15:00:00-05:00",
       "all_day": false,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/26749"
