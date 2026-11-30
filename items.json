@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:15:05.152846-05:00",
+  "updated": "2026-11-30T16:53:08.763354-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1050,6 +1050,22 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/28887"
     },
     {
+      "id": "https://stbrendanhigh.instructure.com/courses/1220/announcements/5339",
+      "title": "IXL Quiz (Thu/Fri; from email)",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Quiz",
+      "status": "due",
+      "due": "2026-12-03T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/announcements/5339"
+    },
+    {
       "id": "29120",
       "title": "TEST- Proyecto \"Las Navidades\"",
       "course": "Spanish 2 - Alvarez - 7(A)",
@@ -1064,6 +1080,22 @@
       "all_day": false,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1180/assignments/29120"
+    },
+    {
+      "id": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5348",
+      "title": "Key Club Monthly Meeting (cafeteria; from email)",
+      "course": "Key Club",
+      "subject": "Key Club",
+      "subject_key": "club",
+      "teacher": "",
+      "color": "#4f46e5",
+      "primary": true,
+      "type": "Other",
+      "status": "due",
+      "due": "2026-12-07T14:45:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5348"
     },
     {
       "id": "26842",
