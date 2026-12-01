@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:53:08.763354-05:00",
+  "updated": "2026-12-01T16:09:29.382620-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -970,22 +970,6 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/24285"
     },
     {
-      "id": "26846",
-      "title": "Healthy Food Guidelines (M10,L3)",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Other",
-      "status": "due",
-      "due": "2026-11-30T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26846"
-    },
-    {
       "id": "26837",
       "title": "Dress Out / Participation",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1000,6 +984,22 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26837"
+    },
+    {
+      "id": "29697",
+      "title": "Topic 11 Textbook",
+      "course": "World History - Aguiar - 1(A)",
+      "subject": "World History",
+      "subject_key": "wh",
+      "teacher": "Aguiar",
+      "color": "#b45309",
+      "primary": true,
+      "type": "Homework",
+      "status": "due",
+      "due": "2026-12-01T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/29697"
     },
     {
       "id": "29353",
@@ -1080,6 +1080,38 @@
       "all_day": false,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1180/assignments/29120"
+    },
+    {
+      "id": "29586",
+      "title": "Voc. #7 Completing the Sentence",
+      "course": "English 1 - Duran - 4(A)",
+      "subject": "English 1",
+      "subject_key": "eng",
+      "teacher": "Duran",
+      "color": "#9333ea",
+      "primary": true,
+      "type": "Homework",
+      "status": "due",
+      "due": "2026-12-07T07:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1790/assignments/29586"
+    },
+    {
+      "id": "29587",
+      "title": "Voc. #7 Synonyms",
+      "course": "English 1 - Duran - 4(A)",
+      "subject": "English 1",
+      "subject_key": "eng",
+      "teacher": "Duran",
+      "color": "#9333ea",
+      "primary": true,
+      "type": "Homework",
+      "status": "due",
+      "due": "2026-12-07T07:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1790/assignments/29587"
     },
     {
       "id": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5348",
