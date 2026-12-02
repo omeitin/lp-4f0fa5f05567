@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:09:29.382620-05:00",
+  "updated": "2026-12-02T16:10:16.055722-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -968,38 +968,6 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/24285"
-    },
-    {
-      "id": "26837",
-      "title": "Dress Out / Participation",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Other",
-      "status": "due",
-      "due": "2026-12-01T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26837"
-    },
-    {
-      "id": "29697",
-      "title": "Topic 11 Textbook",
-      "course": "World History - Aguiar - 1(A)",
-      "subject": "World History",
-      "subject_key": "wh",
-      "teacher": "Aguiar",
-      "color": "#b45309",
-      "primary": true,
-      "type": "Homework",
-      "status": "due",
-      "due": "2026-12-01T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/29697"
     },
     {
       "id": "29353",
