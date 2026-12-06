@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:07:23.819583-05:00",
+  "updated": "2026-12-06T06:51:20.692231-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -730,22 +730,6 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1790/assignments/25754"
     },
     {
-      "id": "22007",
-      "title": "Dress Out / Participation (no submission)",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Other",
-      "status": "missing",
-      "due": "2026-11-05T23:59:00-05:00",
-      "all_day": true,
-      "points": 100.0,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/22007"
-    },
-    {
       "id": "26952",
       "title": "Run Test (no submission)",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -760,6 +744,22 @@
       "all_day": true,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26952"
+    },
+    {
+      "id": "22007",
+      "title": "Dress Out / Participation (no submission)",
+      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
+      "subject": "HOPE-PE",
+      "subject_key": "pe",
+      "teacher": "Sussingham",
+      "color": "#64748b",
+      "primary": false,
+      "type": "Other",
+      "status": "missing",
+      "due": "2026-11-05T23:59:00-05:00",
+      "all_day": true,
+      "points": 100.0,
+      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/22007"
     },
     {
       "id": "24706",
@@ -968,22 +968,6 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/24285"
-    },
-    {
-      "id": "26846",
-      "title": "Healthy Food Guidelines (M10,L3)",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Other",
-      "status": "due",
-      "due": "2026-12-04T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26846"
     },
     {
       "id": "29586",

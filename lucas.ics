@@ -60,22 +60,10 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:HOPE-PE · Other: Healthy Food Guidelines (M10\,L3)
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261204T210723Z
-UID:lucas-assignment-26846@planner
-DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
- c 4 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assignm
- ents/26846
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26846
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:English 1 · Homework: Voc. #7 Completing the Sentence
 DTSTART;TZID=America/New_York:20261207T070000
 DTEND;TZID=America/New_York:20261207T071500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29586@planner
 DESCRIPTION:English 1 - Duran - 4(A)\nDue Mon Dec 7 7:00 AM\nhttps://stbre
  ndanhigh.instructure.com/courses/1790/assignments/29586
@@ -86,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:English 1 · Homework: Voc. #7 Synonyms
 DTSTART;TZID=America/New_York:20261207T070000
 DTEND;TZID=America/New_York:20261207T071500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29587@planner
 DESCRIPTION:English 1 - Duran - 4(A)\nDue Mon Dec 7 7:00 AM\nhttps://stbre
  ndanhigh.instructure.com/courses/1790/assignments/29587
@@ -98,7 +86,7 @@ SUMMARY:Key Club · Other: Key Club Monthly Meeting (cafeteria\; from emai
  l)
 DTSTART;TZID=America/New_York:20261207T144500
 DTEND;TZID=America/New_York:20261207T150000
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1846/an
  nouncements/5348@planner
 DESCRIPTION:Key Club\nDue Mon Dec 7 2:45 PM\nhttps://stbrendanhigh.instruc
@@ -110,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-26842@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Mon De
  c 7 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assignm
@@ -122,7 +110,7 @@ BEGIN:VEVENT
 SUMMARY:English 1 · Homework: E5\, TT5\, and B2 due 12/07
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29998@planner
 DESCRIPTION:English 1 - Duran - 4(A)\nDue Mon Dec 7 end of day\nhttps://st
  brendanhigh.instructure.com/courses/1790/assignments/29998
@@ -133,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:Algebra 1 · Homework: ✅ IXLs in Section L 5-6-8-9
 DTSTART;TZID=America/New_York:20261208T080000
 DTEND;TZID=America/New_York:20261208T081500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29271@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 8:00 AM\nhttps:/
  /stbrendanhigh.instructure.com/courses/1220/assignments/29271
@@ -145,7 +133,7 @@ SUMMARY:✏️ Algebra 1 · Quiz: 🧐✏️ Quiz# 3 Lessons 3.1-3.6 and 4
  .1
 DTSTART;TZID=America/New_York:20261208T150000
 DTEND;TZID=America/New_York:20261208T151500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29257@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 3:00 PM\nhttps:/
  /stbrendanhigh.instructure.com/courses/1220/assignments/29257
@@ -161,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:Algebra 1 · Homework: 📘 Pearson HW Lesson 4.1
 DTSTART;TZID=America/New_York:20261208T200000
 DTEND;TZID=America/New_York:20261208T201500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-29256@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Tue Dec 8 8:00 PM\nhttps:/
  /stbrendanhigh.instructure.com/courses/1220/assignments/29256
@@ -172,7 +160,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Dress Out / Participation
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-26845@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Thu De
  c 10 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -184,7 +172,7 @@ BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Nutrient Labels and Food Safety (M10\,L4)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-26849@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
  c 11 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -196,7 +184,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T151500
-DTSTAMP:20261204T210723Z
+DTSTAMP:20261206T115120Z
 UID:lucas-assignment-26749@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
