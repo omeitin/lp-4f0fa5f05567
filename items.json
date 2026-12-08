@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:11:12.791147-05:00",
+  "updated": "2026-12-08T16:58:16.915448-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -968,6 +968,22 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/24285"
+    },
+    {
+      "id": "29271",
+      "title": "✅ IXLs in Section L  5-6-8-9 (graded 0/100)",
+      "course": "Algebra 1 - De La Campa - 3(A)",
+      "subject": "Algebra 1",
+      "subject_key": "alg",
+      "teacher": "De La Campa",
+      "color": "#2563eb",
+      "primary": true,
+      "type": "Homework",
+      "status": "missing",
+      "due": "2026-12-08T08:00:00-05:00",
+      "all_day": false,
+      "points": 100.0,
+      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29271"
     },
     {
       "id": "29256",
