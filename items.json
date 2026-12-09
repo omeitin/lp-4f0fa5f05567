@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:58:16.915448-05:00",
+  "updated": "2026-12-09T07:00:28.186561-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -986,22 +986,6 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29271"
     },
     {
-      "id": "29256",
-      "title": "📘 Pearson HW Lesson 4.1",
-      "course": "Algebra 1 - De La Campa - 3(A)",
-      "subject": "Algebra 1",
-      "subject_key": "alg",
-      "teacher": "De La Campa",
-      "color": "#2563eb",
-      "primary": true,
-      "type": "Homework",
-      "status": "due",
-      "due": "2026-12-08T20:00:00-05:00",
-      "all_day": false,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29256"
-    },
-    {
       "id": "26845",
       "title": "Dress Out / Participation",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1112,6 +1096,22 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1373/announcements/5664"
+    },
+    {
+      "id": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5716",
+      "title": "Ch. 3 Test (from email)",
+      "course": "Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)",
+      "subject": "Theology",
+      "subject_key": "theo",
+      "teacher": "Heistand",
+      "color": "#0891b2",
+      "primary": true,
+      "type": "Test",
+      "status": "due",
+      "due": "2026-12-11T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5716"
     },
     {
       "id": "26749",
