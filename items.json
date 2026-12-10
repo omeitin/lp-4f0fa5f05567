@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:07:06.313371-05:00",
+  "updated": "2026-12-10T16:10:41.193029-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -876,7 +876,7 @@
     {
       "id": "27215",
       "title": "Luke 6 Notebook Reflection (no submission)",
-      "course": "Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)",
+      "course": "Rev Christ in Scripture-Jewish Hist - Heistand - 2(A)",
       "subject": "Theology",
       "subject_key": "theo",
       "teacher": "Heistand",
@@ -986,22 +986,6 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/29271"
     },
     {
-      "id": "https://stbrendanhigh.instructure.com/courses/1220/announcements/5729",
-      "title": "Last day for make-ups (lab 2:45–4:00 PM; from email)",
-      "course": "Algebra 1 - De La Campa - 3(A)",
-      "subject": "Algebra 1",
-      "subject_key": "alg",
-      "teacher": "De La Campa",
-      "color": "#2563eb",
-      "primary": true,
-      "type": "Project/Lab",
-      "status": "due",
-      "due": "2026-12-10T14:45:00-05:00",
-      "all_day": false,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1220/announcements/5729"
-    },
-    {
       "id": "26845",
       "title": "Dress Out / Participation",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1032,6 +1016,22 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/30351"
+    },
+    {
+      "id": "31328",
+      "title": "CH 7 Quiz Meiosis",
+      "course": "Biology 1 - Solorzano - 6(A)",
+      "subject": "Biology 1",
+      "subject_key": "bio",
+      "teacher": "Solorzano",
+      "color": "#16a34a",
+      "primary": true,
+      "type": "Quiz",
+      "status": "due",
+      "due": "2026-12-11T08:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1373/assignments/31328"
     },
     {
       "id": "30337",
