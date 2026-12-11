@@ -60,87 +60,10 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:HOPE-PE · Other: Dress Out / Participation
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-26845@planner
-DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Thu De
- c 10 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
- ments/26845
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26845
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:World History · Other: Young Washington
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-30351@planner
-DESCRIPTION:World History - Aguiar - 1(A)\nDue Thu Dec 10 end of day\nhttp
- s://stbrendanhigh.instructure.com/courses/1231/assignments/30351
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1231/assignments/30351
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:✏️ Biology 1 · Quiz: CH 7 Quiz Meiosis
-DTSTART;TZID=America/New_York:20261211T080000
-DTEND;TZID=America/New_York:20261211T081500
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-31328@planner
-DESCRIPTION:Biology 1 - Solorzano - 6(A)\nDue Fri Dec 11 8:00 AM\nhttps://
- stbrendanhigh.instructure.com/courses/1373/assignments/31328
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1373/assignments/31328
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Quiz in 1 hour: CH 7 Quiz Meiosis
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:World History · Homework: Q2-Study Guide
-DTSTART;TZID=America/New_York:20261211T080000
-DTEND;TZID=America/New_York:20261211T081500
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-30337@planner
-DESCRIPTION:World History - Aguiar - 1(A)\nDue Fri Dec 11 8:00 AM\nhttps:/
- /stbrendanhigh.instructure.com/courses/1231/assignments/30337
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1231/assignments/30337
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:✏️ Algebra 1 · Quiz: Quiz Review Work
-DTSTART;TZID=America/New_York:20261211T080000
-DTEND;TZID=America/New_York:20261211T081500
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-30485@planner
-DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Fri Dec 11 8:00 AM\nhttps:
- //stbrendanhigh.instructure.com/courses/1220/assignments/30485
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1220/assignments/30485
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Quiz in 1 hour: Quiz Review Work
-TRIGGER:-PT1H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:English 1 · Homework: ACT IV-V Study Guide
-DTSTART;TZID=America/New_York:20261211T143000
-DTEND;TZID=America/New_York:20261211T144500
-DTSTAMP:20261210T211041Z
-UID:lucas-assignment-30517@planner
-DESCRIPTION:English 1 - Duran - 4(A)\nDue Fri Dec 11 2:30 PM\nhttps://stbr
- endanhigh.instructure.com/courses/1790/assignments/30517
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1790/assignments/30517
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:HOPE-PE · Other: Nutrient Labels and Food Safety (M10\,L4)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261210T211041Z
+DTSTAMP:20261211T211122Z
 UID:lucas-assignment-26849@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
  c 11 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -152,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:✏️ Biology 1 · Quiz: Chapter 7 Quiz (from email)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261210T211041Z
+DTSTAMP:20261211T211122Z
 UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1373/an
  nouncements/5664@planner
 DESCRIPTION:Biology 1 - Solorzano - 6(A)\nDue Fri Dec 11 end of day\nhttps
@@ -169,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Theology · Test: Ch. 3 Test (from email)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261210T211041Z
+DTSTAMP:20261211T211122Z
 UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1459/an
  nouncements/5716@planner
 DESCRIPTION:Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)\nDu
@@ -184,10 +107,32 @@ TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Key Club · Other: Member Application
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261211T211122Z
+UID:lucas-assignment-16512@planner
+DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
+ gh.instructure.com/courses/1846/assignments/16512
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1846/assignments/16512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Key Club · Other: Member Contract
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261211T211122Z
+UID:lucas-assignment-19262@planner
+DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
+ gh.instructure.com/courses/1846/assignments/19262
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1846/assignments/19262
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T151500
-DTSTAMP:20261210T211041Z
+DTSTAMP:20261211T211122Z
 UID:lucas-assignment-26749@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
