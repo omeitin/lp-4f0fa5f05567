@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:58:38.006331-05:00",
+  "updated": "2026-12-13T11:54:49.485622-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1016,6 +1016,22 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/30485"
+    },
+    {
+      "id": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5892",
+      "title": "Quarterly Exam this week - study guide in Module 6; reviewed in class Mon (from email)",
+      "course": "Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)",
+      "subject": "Theology",
+      "subject_key": "theo",
+      "teacher": "Heistand",
+      "color": "#0891b2",
+      "primary": true,
+      "type": "Test",
+      "status": "due",
+      "due": "2026-12-14T08:00:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5892"
     },
     {
       "id": "16512",

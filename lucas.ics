@@ -60,10 +60,30 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:📝 Theology · Test: Quarterly Exam this week - study guide in M
+ odule 6\; reviewed in class Mon (from email)
+DTSTART;TZID=America/New_York:20261214T080000
+DTEND;TZID=America/New_York:20261214T081500
+DTSTAMP:20261213T165449Z
+UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1459/an
+ nouncements/5892@planner
+DESCRIPTION:Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)\nDu
+ e Mon Dec 14 8:00 AM\nhttps://stbrendanhigh.instructure.com/courses/1459/a
+ nnouncements/5892
+TRANSP:TRANSPARENT
+URL:https://stbrendanhigh.instructure.com/courses/1459/announcements/5892
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Test in 1 hour: Quarterly Exam this week - study guide in Modu
+ le 6\; reviewed in class Mon (from email)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Key Club · Other: Member Application
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261213T115838Z
+DTSTAMP:20261213T165449Z
 UID:lucas-assignment-16512@planner
 DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/16512
@@ -74,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Key Club · Other: Member Contract
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261213T115838Z
+DTSTAMP:20261213T165449Z
 UID:lucas-assignment-19262@planner
 DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/19262
@@ -85,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T151500
-DTSTAMP:20261213T115838Z
+DTSTAMP:20261213T165449Z
 UID:lucas-assignment-26749@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
