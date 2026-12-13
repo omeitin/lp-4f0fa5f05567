@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:50:55.907827-05:00",
+  "updated": "2026-12-13T06:58:38.006331-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1016,54 +1016,6 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/30485"
-    },
-    {
-      "id": "26849",
-      "title": "Nutrient Labels and Food Safety (M10,L4)",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Other",
-      "status": "due",
-      "due": "2026-12-11T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26849"
-    },
-    {
-      "id": "https://stbrendanhigh.instructure.com/courses/1373/announcements/5664",
-      "title": "Chapter 7 Quiz (from email)",
-      "course": "Biology 1 - Solorzano - 6(A)",
-      "subject": "Biology 1",
-      "subject_key": "bio",
-      "teacher": "Solorzano",
-      "color": "#16a34a",
-      "primary": true,
-      "type": "Quiz",
-      "status": "due",
-      "due": "2026-12-11T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1373/announcements/5664"
-    },
-    {
-      "id": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5716",
-      "title": "Ch. 3 Test (from email)",
-      "course": "Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)",
-      "subject": "Theology",
-      "subject_key": "theo",
-      "teacher": "Heistand",
-      "color": "#0891b2",
-      "primary": true,
-      "type": "Test",
-      "status": "due",
-      "due": "2026-12-11T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5716"
     },
     {
       "id": "16512",
