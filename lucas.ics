@@ -63,7 +63,7 @@ BEGIN:VEVENT
 SUMMARY:Key Club · Other: Member Application
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261213T165529Z
+DTSTAMP:20261213T210948Z
 UID:lucas-assignment-16512@planner
 DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/16512
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Key Club · Other: Member Contract
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261213T165529Z
+DTSTAMP:20261213T210948Z
 UID:lucas-assignment-19262@planner
 DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/19262
@@ -87,7 +87,7 @@ SUMMARY:📝 Theology · Test: Quarterly Exam study guide review in class
  ail)
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261213T165529Z
+DTSTAMP:20261213T210948Z
 UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1459/an
  nouncements/5892@planner
 DESCRIPTION:Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)\nDu
@@ -107,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T151500
-DTSTAMP:20261213T165529Z
+DTSTAMP:20261213T210948Z
 UID:lucas-assignment-26749@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
