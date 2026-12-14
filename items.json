@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T11:52:03.867580-05:00",
+  "updated": "2026-12-14T11:52:23.336801-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1112,22 +1112,6 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1846/assignments/30254"
-    },
-    {
-      "id": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5929",
-      "title": "Christmas Smiles direct service (5 direct CSL hours; time on flyer; from email)",
-      "course": "Key Club",
-      "subject": "Key Club",
-      "subject_key": "club",
-      "teacher": "",
-      "color": "#4f46e5",
-      "primary": true,
-      "type": "Other",
-      "status": "due",
-      "due": "2026-12-19T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5929"
     }
   ]
 }
