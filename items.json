@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T11:52:23.336801-05:00",
+  "updated": "2026-12-14T16:13:37.590120-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1064,6 +1064,22 @@
       "all_day": true,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5892"
+    },
+    {
+      "id": "31585",
+      "title": "Quarterly 2",
+      "course": "Biology 1 - Solorzano - 6(A)",
+      "subject": "Biology 1",
+      "subject_key": "bio",
+      "teacher": "Solorzano",
+      "color": "#16a34a",
+      "primary": true,
+      "type": "Test",
+      "status": "due",
+      "due": "2026-12-16T14:30:00-05:00",
+      "all_day": false,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1373/assignments/31585"
     },
     {
       "id": "26749",
