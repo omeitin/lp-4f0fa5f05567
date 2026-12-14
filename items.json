@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:09:48.762891-05:00",
+  "updated": "2026-12-14T11:52:03.867580-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -810,22 +810,6 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1180/assignments/26675"
     },
     {
-      "id": "25381",
-      "title": "🧐✏️ Quiz# 2 Lessons 3.1-3.2 (graded 0/100)",
-      "course": "Algebra 1 - De La Campa - 3(A)",
-      "subject": "Algebra 1",
-      "subject_key": "alg",
-      "teacher": "De La Campa",
-      "color": "#2563eb",
-      "primary": true,
-      "type": "Quiz",
-      "status": "missing",
-      "due": "2026-11-09T15:00:00-05:00",
-      "all_day": false,
-      "points": 100.0,
-      "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/25381"
-    },
-    {
       "id": "26829",
       "title": "Dress Out / Participation (no submission)",
       "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
@@ -1050,6 +1034,22 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1846/assignments/19262"
     },
     {
+      "id": "31517",
+      "title": "Notebook Check",
+      "course": "World History - Aguiar - 1(A)",
+      "subject": "World History",
+      "subject_key": "wh",
+      "teacher": "Aguiar",
+      "color": "#b45309",
+      "primary": true,
+      "type": "Other",
+      "status": "due",
+      "due": "2026-12-14T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1231/assignments/31517"
+    },
+    {
       "id": "https://stbrendanhigh.instructure.com/courses/1459/announcements/5892",
       "title": "Quarterly Exam study guide review in class (exam later this week; day not posted; study guide in Module 6) (from email)",
       "course": "Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)",
@@ -1080,6 +1080,54 @@
       "all_day": false,
       "points": null,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/26749"
+    },
+    {
+      "id": "31537",
+      "title": "Quarterly Review",
+      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
+      "subject": "HOPE-PE",
+      "subject_key": "pe",
+      "teacher": "Sussingham",
+      "color": "#64748b",
+      "primary": false,
+      "type": "Test",
+      "status": "due",
+      "due": "2026-12-18T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/31537"
+    },
+    {
+      "id": "30254",
+      "title": "Dec 19: Christmas Smiles",
+      "course": "26-27 Key Club",
+      "subject": "Key Club",
+      "subject_key": "club",
+      "teacher": "",
+      "color": "#4f46e5",
+      "primary": true,
+      "type": "Other",
+      "status": "due",
+      "due": "2026-12-19T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1846/assignments/30254"
+    },
+    {
+      "id": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5929",
+      "title": "Christmas Smiles direct service (5 direct CSL hours; time on flyer; from email)",
+      "course": "Key Club",
+      "subject": "Key Club",
+      "subject_key": "club",
+      "teacher": "",
+      "color": "#4f46e5",
+      "primary": true,
+      "type": "Other",
+      "status": "due",
+      "due": "2026-12-19T23:59:00-05:00",
+      "all_day": true,
+      "points": null,
+      "url": "https://stbrendanhigh.instructure.com/courses/1846/announcements/5929"
     }
   ]
 }
