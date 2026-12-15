@@ -60,57 +60,18 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Key Club · Other: Member Application
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T211337Z
-UID:lucas-assignment-16512@planner
-DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
- gh.instructure.com/courses/1846/assignments/16512
+SUMMARY:📝 World History · Test: Quarter 2 Test
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261215T210936Z
+UID:lucas-assignment-31688@planner
+DESCRIPTION:World History - Aguiar - 1(A)\nDue Tue Dec 15 end of day\nhttp
+ s://stbrendanhigh.instructure.com/courses/1231/assignments/31688
 TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1846/assignments/16512
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Key Club · Other: Member Contract
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T211337Z
-UID:lucas-assignment-19262@planner
-DESCRIPTION:26-27 Key Club\nDue Mon Dec 14 end of day\nhttps://stbrendanhi
- gh.instructure.com/courses/1846/assignments/19262
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1846/assignments/19262
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:World History · Other: Notebook Check
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T211337Z
-UID:lucas-assignment-31517@planner
-DESCRIPTION:World History - Aguiar - 1(A)\nDue Mon Dec 14 end of day\nhttp
- s://stbrendanhigh.instructure.com/courses/1231/assignments/31517
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1231/assignments/31517
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📝 Theology · Test: Quarterly Exam study guide review in class 
- (exam later this week\; day not posted\; study guide in Module 6) (from em
- ail)
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261214T211337Z
-UID:lucas-assignment-https://stbrendanhigh.instructure.com/courses/1459/an
- nouncements/5892@planner
-DESCRIPTION:Rev Christ in Scripture-Jewish Hist (S1) - Heistand - 2(A)\nDu
- e Mon Dec 14 end of day\nhttps://stbrendanhigh.instructure.com/courses/145
- 9/announcements/5892
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1459/announcements/5892
+URL:https://stbrendanhigh.instructure.com/courses/1231/assignments/31688
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Test in 1 hour: Quarterly Exam study guide review in class (ex
- am later this week\; day not posted\; study guide in Module 6) (from email
- )
+DESCRIPTION:Test in 1 hour: Quarter 2 Test
 TRIGGER:-PT5H
 END:VALARM
 END:VEVENT
@@ -118,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Biology 1 · Test: Quarterly 2
 DTSTART;TZID=America/New_York:20261216T143000
 DTEND;TZID=America/New_York:20261216T144500
-DTSTAMP:20261214T211337Z
+DTSTAMP:20261215T210936Z
 UID:lucas-assignment-31585@planner
 DESCRIPTION:Biology 1 - Solorzano - 6(A)\nDue Wed Dec 16 2:30 PM\nhttps://
  stbrendanhigh.instructure.com/courses/1373/assignments/31585
@@ -134,7 +95,7 @@ BEGIN:VEVENT
 SUMMARY:📝 Algebra 1 · Test: 📗📙📗Test #3 Quarterly Exam
 DTSTART;TZID=America/New_York:20261216T150000
 DTEND;TZID=America/New_York:20261216T151500
-DTSTAMP:20261214T211337Z
+DTSTAMP:20261215T210936Z
 UID:lucas-assignment-26749@planner
 DESCRIPTION:Algebra 1 - De La Campa - 3(A)\nDue Wed Dec 16 3:00 PM\nhttps:
  //stbrendanhigh.instructure.com/courses/1220/assignments/26749
@@ -150,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:📝 HOPE-PE · Test: Quarterly Review
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261214T211337Z
+DTSTAMP:20261215T210936Z
 UID:lucas-assignment-31537@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
  c 18 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -167,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:Key Club · Other: Dec 19: Christmas Smiles
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261214T211337Z
+DTSTAMP:20261215T210936Z
 UID:lucas-assignment-30254@planner
 DESCRIPTION:26-27 Key Club\nDue Sat Dec 19 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/30254
