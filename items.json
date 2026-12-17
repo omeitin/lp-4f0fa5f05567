@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:15:26.957789-05:00",
+  "updated": "2026-12-17T16:08:58.764332-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -1002,36 +1002,20 @@
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/30485"
     },
     {
-      "id": "31859",
-      "title": "Quarterly 2",
-      "course": "English 1 - Duran - 4(A)",
-      "subject": "English 1",
-      "subject_key": "eng",
-      "teacher": "Duran",
-      "color": "#9333ea",
-      "primary": true,
+      "id": "26826",
+      "title": "Quarterly (Module 3-4)",
+      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
+      "subject": "HOPE-PE",
+      "subject_key": "pe",
+      "teacher": "Sussingham",
+      "color": "#64748b",
+      "primary": false,
       "type": "Test",
       "status": "due",
-      "due": "2026-12-16T23:59:00-05:00",
-      "all_day": true,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1790/assignments/31859"
-    },
-    {
-      "id": "31806",
-      "title": "Biology Quarterly 2",
-      "course": "Biology 1 - Solorzano - 6(A)",
-      "subject": "Biology 1",
-      "subject_key": "bio",
-      "teacher": "Solorzano",
-      "color": "#16a34a",
-      "primary": true,
-      "type": "Test",
-      "status": "due",
-      "due": "2026-12-17T14:30:00-05:00",
+      "due": "2026-12-17T23:30:00-05:00",
       "all_day": false,
       "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1373/assignments/31806"
+      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26826"
     },
     {
       "id": "31537",

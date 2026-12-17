@@ -60,34 +60,19 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:📝 English 1 · Test: Quarterly 2
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261216T211526Z
-UID:lucas-assignment-31859@planner
-DESCRIPTION:English 1 - Duran - 4(A)\nDue Wed Dec 16 end of day\nhttps://s
- tbrendanhigh.instructure.com/courses/1790/assignments/31859
+SUMMARY:📝 HOPE-PE · Test: Quarterly (Module 3-4)
+DTSTART;TZID=America/New_York:20261217T233000
+DTEND;TZID=America/New_York:20261217T234500
+DTSTAMP:20261217T210858Z
+UID:lucas-assignment-26826@planner
+DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Thu De
+ c 17 11:30 PM\nhttps://stbrendanhigh.instructure.com/courses/1319/assignme
+ nts/26826
 TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1790/assignments/31859
+URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/26826
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Test in 1 hour: Quarterly 2
-TRIGGER:-PT5H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:📝 Biology 1 · Test: Biology Quarterly 2
-DTSTART;TZID=America/New_York:20261217T143000
-DTEND;TZID=America/New_York:20261217T144500
-DTSTAMP:20261216T211526Z
-UID:lucas-assignment-31806@planner
-DESCRIPTION:Biology 1 - Solorzano - 6(A)\nDue Thu Dec 17 2:30 PM\nhttps://
- stbrendanhigh.instructure.com/courses/1373/assignments/31806
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1373/assignments/31806
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Test in 1 hour: Biology Quarterly 2
+DESCRIPTION:Test in 1 hour: Quarterly (Module 3-4)
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -95,7 +80,7 @@ BEGIN:VEVENT
 SUMMARY:📝 HOPE-PE · Test: Quarterly Review
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-DTSTAMP:20261216T211526Z
+DTSTAMP:20261217T210858Z
 UID:lucas-assignment-31537@planner
 DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
  c 18 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
@@ -112,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Key Club · Other: Dec 19: Christmas Smiles
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20261216T211526Z
+DTSTAMP:20261217T210858Z
 UID:lucas-assignment-30254@planner
 DESCRIPTION:26-27 Key Club\nDue Sat Dec 19 end of day\nhttps://stbrendanhi
  gh.instructure.com/courses/1846/assignments/30254
