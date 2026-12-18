@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:08:58.764332-05:00",
+  "updated": "2026-12-18T16:11:04.941732-05:00",
   "timezone": "America/New_York",
   "window_days": 21,
   "subjects": [
@@ -948,7 +948,7 @@
       "primary": true,
       "type": "Homework",
       "status": "missing",
-      "due": "2026-11-17T20:00:00-05:00",
+      "due": "2026-11-20T10:07:00-05:00",
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/24285"
@@ -1000,22 +1000,6 @@
       "all_day": false,
       "points": 100.0,
       "url": "https://stbrendanhigh.instructure.com/courses/1220/assignments/30485"
-    },
-    {
-      "id": "26826",
-      "title": "Quarterly (Module 3-4)",
-      "course": "HOPE-Physical Education (Core) - Sussingham - 5(A)",
-      "subject": "HOPE-PE",
-      "subject_key": "pe",
-      "teacher": "Sussingham",
-      "color": "#64748b",
-      "primary": false,
-      "type": "Test",
-      "status": "due",
-      "due": "2026-12-17T23:30:00-05:00",
-      "all_day": false,
-      "points": null,
-      "url": "https://stbrendanhigh.instructure.com/courses/1319/assignments/26826"
     },
     {
       "id": "31537",
