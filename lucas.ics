@@ -7,32 +7,4 @@ X-WR-CALNAME:Lucas – School Planner
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/New_York
-BEGIN:VEVENT
-SUMMARY:📝 HOPE-PE · Test: Quarterly Review
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-DTSTAMP:20261218T211104Z
-UID:lucas-assignment-31537@planner
-DESCRIPTION:HOPE-Physical Education (Core) - Sussingham - 5(A)\nDue Fri De
- c 18 end of day\nhttps://stbrendanhigh.instructure.com/courses/1319/assign
- ments/31537
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1319/assignments/31537
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Test in 1 hour: Quarterly Review
-TRIGGER:-PT5H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Key Club · Other: Dec 19: Christmas Smiles
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-DTSTAMP:20261218T211104Z
-UID:lucas-assignment-30254@planner
-DESCRIPTION:26-27 Key Club\nDue Sat Dec 19 end of day\nhttps://stbrendanhi
- gh.instructure.com/courses/1846/assignments/30254
-TRANSP:TRANSPARENT
-URL:https://stbrendanhigh.instructure.com/courses/1846/assignments/30254
-END:VEVENT
 END:VCALENDAR
